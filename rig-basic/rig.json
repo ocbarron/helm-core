@@ -1,0 +1,9 @@
+{
+  "contract": 1,
+  "base": 1,
+  "person": { "name": "You", "email": "you@example.com" },
+  "timezone": "",
+  "workspaces": [{ "id": "personal", "name": "Personal", "color": "#1D4FAE", "ai": "full" }],
+  "connections": [],
+  "features": {}
+}

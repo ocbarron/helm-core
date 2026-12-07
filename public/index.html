@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helm</title>
+<link rel="icon" href="icons/helm.png">
+<link rel="stylesheet" href="ui/tokens.css">
+<link rel="stylesheet" href="ui/ui.css">
+<script src="/vendor/lucide.js"></script>
+<script src="/vendor/marked.js"></script>
+<script src="/vendor/chart.js"></script>
+<script src="ui/ui.js"></script>
+<style>html,body{margin:0;height:100%}
+#app{height:100vh;display:flex;flex-direction:column;overflow:hidden}
+#body{flex:1;min-height:0;display:flex}
+#mainwrap{flex:1;min-width:0;display:flex;flex-direction:column;background:var(--ui-page);position:relative}
+</style>
+</head>
+<body class="ui">
+<div id="app"><div id="bar"></div><div id="body"><div id="panel" style="display:contents"></div><div id="mainwrap"><div id="strip" class="ui-ctabs-strip"></div><div id="notices"></div><main id="deck" class="ui-page"></main><div id="drawer"></div></div></div></div>
+<div id="layer"></div>
+<div id="modal"></div>
+<script>if (/Electron/.test(navigator.userAgent)) document.body.classList.add('electron');</script>
+<script src="adf.js"></script>
+<script src="next-chat.js"></script>
+<script src="next-pages.js"></script>
+<script src="next-items.js"></script>
+<script src="next-roadmap.js"></script>
+<script src="next-drawer.js"></script>
+<script src="next-setup.js"></script>
+<script src="next.js"></script>
+</body>
+</html>

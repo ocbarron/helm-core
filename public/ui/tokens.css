@@ -1,0 +1,26 @@
+:root{
+
+  --ui-navy:#0B2A6E; --ui-navy-deep:#0A1F5C; --ui-blue:#1D4FAE; --ui-blue-strong:#173A94; --ui-sky:#7AD8F4;
+
+  --ui-page:#EAF3FC; --ui-panel:#DCEBFB; --ui-card:#FFFFFF; --ui-sunken:#F3F8FE; --ui-field-on-navy:#1A3F98; --ui-on-navy-lit:#3A62C4;
+
+  --ui-line:#D3E0F0; --ui-line-soft:#E3ECF7;
+
+  --ui-text:#14213D; --ui-text-2:#45526B; --ui-text-3:#5C6A84; --ui-on-navy:#FFFFFF; --ui-on-navy-2:#B9C9EA;
+
+  --ui-accent:var(--ui-blue); --ui-accent-soft:#DCEBFB; --ui-accent-text:var(--ui-blue-strong);
+  --ui-good:#1F6F47; --ui-good-soft:#E2F1E7;
+  --ui-warn:#875500; --ui-warn-soft:#FBEFD6;
+  --ui-bad:#A8392F;  --ui-bad-soft:#F9E6E2;
+
+  --ui-font:ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif;
+  --ui-fs-xs:12px; --ui-fs-sm:13px; --ui-fs-md:14px; --ui-fs-lg:15.5px; --ui-fs-xl:18px; --ui-fs-title:25px;
+
+  --ui-1:4px; --ui-2:8px; --ui-3:12px; --ui-4:16px; --ui-5:20px; --ui-6:24px; --ui-7:28px;
+
+  --ui-r-sm:10px; --ui-r:14px; --ui-r-pill:999px;
+  --ui-shadow:0 1px 2px rgba(11,42,110,.06),0 6px 18px rgba(11,42,110,.08);
+  --ui-ring:0 0 0 1.5px var(--ui-accent);
+
+  --ui-control:28px; --ui-control-lg:32px; --ui-icon:16px; --ui-bar:44px; --ui-panel-w:384px; --ui-col:940px;
+}
